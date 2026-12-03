@@ -1,54 +1,60 @@
 {
-  "timestamp": "2026-12-01T21:21:02.283Z",
+  "timestamp": "2026-12-03T02:29:50.633Z",
   "totalPlayersAnalyzed": 100,
   "results": [
     {
       "championId": 0,
-      "championName": "Yunara",
-      "role": "adc",
-      "count": 71
+      "championName": "Ahri",
+      "role": "mid",
+      "count": 62
     },
     {
       "championId": 0,
-      "championName": "Ahri",
-      "role": "mid",
-      "count": 63
+      "championName": "Yunara",
+      "role": "adc",
+      "count": 55
     },
     {
       "championId": 0,
       "championName": "Ezreal",
       "role": "adc",
-      "count": 49
-    },
-    {
-      "championId": 0,
-      "championName": "Akali",
-      "role": "mid",
-      "count": 46
+      "count": 50
     },
     {
       "championId": 0,
       "championName": "LeeSin",
       "role": "jungle",
-      "count": 44
-    },
-    {
-      "championId": 0,
-      "championName": "Syndra",
-      "role": "mid",
-      "count": 43
-    },
-    {
-      "championId": 0,
-      "championName": "Locke",
-      "role": "mid",
-      "count": 42
+      "count": 47
     },
     {
       "championId": 0,
       "championName": "Nautilus",
       "role": "support",
-      "count": 42
+      "count": 40
+    },
+    {
+      "championId": 0,
+      "championName": "Akali",
+      "role": "mid",
+      "count": 40
+    },
+    {
+      "championId": 0,
+      "championName": "Locke",
+      "role": "mid",
+      "count": 39
+    },
+    {
+      "championId": 0,
+      "championName": "Syndra",
+      "role": "mid",
+      "count": 39
+    },
+    {
+      "championId": 0,
+      "championName": "AurelionSol",
+      "role": "adc",
+      "count": 34
     },
     {
       "championId": 0,
@@ -58,27 +64,33 @@
     },
     {
       "championId": 0,
-      "championName": "Kalista",
-      "role": "adc",
+      "championName": "Yone",
+      "role": "mid",
       "count": 32
     },
     {
       "championId": 0,
-      "championName": "AurelionSol",
+      "championName": "Kalista",
       "role": "adc",
-      "count": 32
+      "count": 31
     },
     {
       "championId": 0,
       "championName": "JarvanIV",
       "role": "jungle",
-      "count": 31
+      "count": 29
+    },
+    {
+      "championId": 0,
+      "championName": "Galio",
+      "role": "mid",
+      "count": 26
     },
     {
       "championId": 0,
       "championName": "Camille",
       "role": "top",
-      "count": 29
+      "count": 26
     },
     {
       "championId": 0,
@@ -88,21 +100,21 @@
     },
     {
       "championId": 0,
+      "championName": "Sylas",
+      "role": "jungle",
+      "count": 25
+    },
+    {
+      "championId": 0,
       "championName": "Riven",
       "role": "mid",
       "count": 25
     },
     {
       "championId": 0,
-      "championName": "Yone",
-      "role": "mid",
+      "championName": "Nidalee",
+      "role": "jungle",
       "count": 24
-    },
-    {
-      "championId": 0,
-      "championName": "Jhin",
-      "role": "adc",
-      "count": 23
     },
     {
       "championId": 0,
@@ -112,13 +124,19 @@
     },
     {
       "championId": 0,
-      "championName": "Galio",
+      "championName": "Jhin",
+      "role": "adc",
+      "count": 22
+    },
+    {
+      "championId": 0,
+      "championName": "Orianna",
       "role": "mid",
       "count": 22
     },
     {
       "championId": 0,
-      "championName": "Sylas",
+      "championName": "Zyra",
       "role": "jungle",
       "count": 22
     },
@@ -126,12 +144,6 @@
       "championId": 0,
       "championName": "Leblanc",
       "role": "mid",
-      "count": 22
-    },
-    {
-      "championId": 0,
-      "championName": "Naafiri",
-      "role": "jungle",
       "count": 22
     },
     {
@@ -148,38 +160,20 @@
     },
     {
       "championId": 0,
-      "championName": "Sion",
-      "role": "top",
-      "count": 20
-    },
-    {
-      "championId": 0,
-      "championName": "Nidalee",
-      "role": "jungle",
-      "count": 20
-    },
-    {
-      "championId": 0,
-      "championName": "Orianna",
-      "role": "mid",
-      "count": 20
-    },
-    {
-      "championId": 0,
-      "championName": "Lulu",
+      "championName": "Bard",
       "role": "support",
       "count": 20
     },
     {
       "championId": 0,
-      "championName": "Ekko",
-      "role": "mid",
-      "count": 19
+      "championName": "Yone",
+      "role": "top",
+      "count": 20
     },
     {
       "championId": 0,
-      "championName": "Yone",
-      "role": "top",
+      "championName": "Twitch",
+      "role": "adc",
       "count": 19
     },
     {
@@ -190,38 +184,38 @@
     },
     {
       "championId": 0,
-      "championName": "KSante",
+      "championName": "Sion",
       "role": "top",
-      "count": 19
-    },
-    {
-      "championId": 0,
-      "championName": "Bard",
-      "role": "support",
-      "count": 19
-    },
-    {
-      "championId": 0,
-      "championName": "Zyra",
-      "role": "jungle",
       "count": 18
     },
     {
       "championId": 0,
-      "championName": "Corki",
+      "championName": "Annie",
+      "role": "mid",
+      "count": 18
+    },
+    {
+      "championId": 0,
+      "championName": "Lulu",
+      "role": "support",
+      "count": 17
+    },
+    {
+      "championId": 0,
+      "championName": "Naafiri",
+      "role": "jungle",
+      "count": 17
+    },
+    {
+      "championId": 0,
+      "championName": "Karthus",
       "role": "adc",
       "count": 17
     },
     {
       "championId": 0,
-      "championName": "Gnar",
+      "championName": "KSante",
       "role": "top",
-      "count": 17
-    },
-    {
-      "championId": 0,
-      "championName": "Twitch",
-      "role": "adc",
       "count": 17
     },
     {
@@ -232,38 +226,38 @@
     },
     {
       "championId": 0,
-      "championName": "Annie",
+      "championName": "Zaahen",
+      "role": "top",
+      "count": 15
+    },
+    {
+      "championId": 0,
+      "championName": "Ryze",
       "role": "mid",
-      "count": 16
+      "count": 14
+    },
+    {
+      "championId": 0,
+      "championName": "Gnar",
+      "role": "top",
+      "count": 14
     },
     {
       "championId": 0,
       "championName": "MonkeyKing",
       "role": "jungle",
-      "count": 15
+      "count": 14
     },
     {
       "championId": 0,
-      "championName": "Taliyah",
+      "championName": "Ekko",
       "role": "mid",
       "count": 14
     },
     {
       "championId": 0,
-      "championName": "Vi",
-      "role": "jungle",
-      "count": 14
-    },
-    {
-      "championId": 0,
-      "championName": "Anivia",
-      "role": "mid",
-      "count": 14
-    },
-    {
-      "championId": 0,
-      "championName": "Karthus",
-      "role": "adc",
+      "championName": "Trundle",
+      "role": "top",
       "count": 14
     },
     {
@@ -274,56 +268,68 @@
     },
     {
       "championId": 0,
-      "championName": "Pyke",
+      "championName": "Jayce",
+      "role": "mid",
+      "count": 13
+    },
+    {
+      "championId": 0,
+      "championName": "Zeri",
+      "role": "adc",
+      "count": 13
+    },
+    {
+      "championId": 0,
+      "championName": "Anivia",
+      "role": "mid",
+      "count": 13
+    },
+    {
+      "championId": 0,
+      "championName": "Sona",
       "role": "support",
       "count": 13
     },
     {
       "championId": 0,
-      "championName": "XinZhao",
-      "role": "jungle",
-      "count": 13
-    },
-    {
-      "championId": 0,
-      "championName": "Ryze",
-      "role": "mid",
+      "championName": "Pyke",
+      "role": "support",
       "count": 12
     },
     {
       "championId": 0,
-      "championName": "Fiora",
-      "role": "top",
+      "championName": "Corki",
+      "role": "adc",
+      "count": 12
+    },
+    {
+      "championId": 0,
+      "championName": "Rell",
+      "role": "support",
+      "count": 12
+    },
+    {
+      "championId": 0,
+      "championName": "Vi",
+      "role": "jungle",
+      "count": 12
+    },
+    {
+      "championId": 0,
+      "championName": "Alistar",
+      "role": "support",
+      "count": 12
+    },
+    {
+      "championId": 0,
+      "championName": "Lux",
+      "role": "mid",
       "count": 12
     },
     {
       "championId": 0,
       "championName": "Renekton",
       "role": "top",
-      "count": 12
-    },
-    {
-      "championId": 0,
-      "championName": "Caitlyn",
-      "role": "adc",
-      "count": 12
-    },
-    {
-      "championId": 0,
-      "championName": "Jayce",
-      "role": "mid",
-      "count": 11
-    },
-    {
-      "championId": 0,
-      "championName": "Zeri",
-      "role": "adc",
-      "count": 11
-    },
-    {
-      "championId": 0,
-      "championName": "Lux",
-      "role": "mid",
       "count": 11
     },
     {
@@ -334,8 +340,8 @@
     },
     {
       "championId": 0,
-      "championName": "Zaahen",
-      "role": "top",
+      "championName": "Taliyah",
+      "role": "mid",
       "count": 10
     },
     {
@@ -346,32 +352,32 @@
     },
     {
       "championId": 0,
-      "championName": "Khazix",
-      "role": "jungle",
-      "count": 10
-    },
-    {
-      "championId": 0,
-      "championName": "Karma",
-      "role": "support",
-      "count": 10
-    },
-    {
-      "championId": 0,
-      "championName": "Vladimir",
+      "championName": "Zoe",
       "role": "mid",
       "count": 10
     },
     {
       "championId": 0,
-      "championName": "Alistar",
+      "championName": "Neeko",
       "role": "support",
       "count": 10
     },
     {
       "championId": 0,
-      "championName": "Irelia",
-      "role": "top",
+      "championName": "Leona",
+      "role": "support",
+      "count": 10
+    },
+    {
+      "championId": 0,
+      "championName": "Aurora",
+      "role": "mid",
+      "count": 9
+    },
+    {
+      "championId": 0,
+      "championName": "Cassiopeia",
+      "role": "mid",
       "count": 9
     },
     {
@@ -382,8 +388,8 @@
     },
     {
       "championId": 0,
-      "championName": "Xayah",
-      "role": "adc",
+      "championName": "Akshan",
+      "role": "mid",
       "count": 9
     },
     {
@@ -394,62 +400,56 @@
     },
     {
       "championId": 0,
-      "championName": "Rakan",
+      "championName": "Fiora",
+      "role": "top",
+      "count": 9
+    },
+    {
+      "championId": 0,
+      "championName": "XinZhao",
+      "role": "jungle",
+      "count": 9
+    },
+    {
+      "championId": 0,
+      "championName": "Caitlyn",
+      "role": "adc",
+      "count": 9
+    },
+    {
+      "championId": 0,
+      "championName": "Karma",
       "role": "support",
       "count": 9
+    },
+    {
+      "championId": 0,
+      "championName": "Irelia",
+      "role": "top",
+      "count": 8
+    },
+    {
+      "championId": 0,
+      "championName": "Aphelios",
+      "role": "adc",
+      "count": 8
+    },
+    {
+      "championId": 0,
+      "championName": "Xayah",
+      "role": "adc",
+      "count": 8
     },
     {
       "championId": 0,
       "championName": "Elise",
       "role": "jungle",
-      "count": 9
-    },
-    {
-      "championId": 0,
-      "championName": "Braum",
-      "role": "support",
-      "count": 9
-    },
-    {
-      "championId": 0,
-      "championName": "Zoe",
-      "role": "mid",
-      "count": 9
-    },
-    {
-      "championId": 0,
-      "championName": "Tristana",
-      "role": "adc",
       "count": 8
     },
     {
       "championId": 0,
-      "championName": "Qiyana",
+      "championName": "Viego",
       "role": "jungle",
-      "count": 8
-    },
-    {
-      "championId": 0,
-      "championName": "Jayce",
-      "role": "jungle",
-      "count": 8
-    },
-    {
-      "championId": 0,
-      "championName": "Akshan",
-      "role": "mid",
-      "count": 8
-    },
-    {
-      "championId": 0,
-      "championName": "Neeko",
-      "role": "support",
-      "count": 8
-    },
-    {
-      "championId": 0,
-      "championName": "Aurora",
-      "role": "top",
       "count": 8
     },
     {
@@ -472,32 +472,26 @@
     },
     {
       "championId": 0,
+      "championName": "Annie",
+      "role": "top",
+      "count": 7
+    },
+    {
+      "championId": 0,
+      "championName": "TwistedFate",
+      "role": "mid",
+      "count": 7
+    },
+    {
+      "championId": 0,
       "championName": "Tristana",
       "role": "mid",
       "count": 7
     },
     {
       "championId": 0,
-      "championName": "Cassiopeia",
-      "role": "mid",
-      "count": 7
-    },
-    {
-      "championId": 0,
-      "championName": "Aurora",
-      "role": "mid",
-      "count": 7
-    },
-    {
-      "championId": 0,
-      "championName": "Rell",
-      "role": "support",
-      "count": 7
-    },
-    {
-      "championId": 0,
-      "championName": "Graves",
-      "role": "jungle",
+      "championName": "Vayne",
+      "role": "top",
       "count": 7
     },
     {
@@ -514,20 +508,20 @@
     },
     {
       "championId": 0,
-      "championName": "Leona",
+      "championName": "Taliyah",
+      "role": "adc",
+      "count": 7
+    },
+    {
+      "championId": 0,
+      "championName": "Rakan",
       "role": "support",
       "count": 7
     },
     {
       "championId": 0,
-      "championName": "Olaf",
-      "role": "top",
-      "count": 7
-    },
-    {
-      "championId": 0,
-      "championName": "Gangplank",
-      "role": "top",
+      "championName": "Khazix",
+      "role": "jungle",
       "count": 7
     },
     {
@@ -538,73 +532,79 @@
     },
     {
       "championId": 0,
-      "championName": "Yunara",
-      "role": "support",
-      "count": 6
+      "championName": "Seraphine",
+      "role": "adc",
+      "count": 7
     },
     {
       "championId": 0,
-      "championName": "Malphite",
-      "role": "top",
-      "count": 6
-    },
-    {
-      "championId": 0,
-      "championName": "Annie",
-      "role": "top",
-      "count": 6
-    },
-    {
-      "championId": 0,
-      "championName": "TwistedFate",
+      "championName": "Yasuo",
       "role": "mid",
       "count": 6
     },
     {
       "championId": 0,
-      "championName": "Viktor",
-      "role": "adc",
-      "count": 6
-    },
-    {
-      "championId": 0,
-      "championName": "Aphelios",
-      "role": "adc",
-      "count": 6
-    },
-    {
-      "championId": 0,
-      "championName": "Riven",
-      "role": "top",
-      "count": 6
-    },
-    {
-      "championId": 0,
-      "championName": "Riven",
-      "role": "adc",
-      "count": 6
-    },
-    {
-      "championId": 0,
-      "championName": "Nunu",
+      "championName": "Qiyana",
       "role": "jungle",
       "count": 6
     },
     {
       "championId": 0,
+      "championName": "Tristana",
+      "role": "adc",
+      "count": 6
+    },
+    {
+      "championId": 0,
+      "championName": "Riven",
+      "role": "top",
+      "count": 6
+    },
+    {
+      "championId": 0,
+      "championName": "Riven",
+      "role": "adc",
+      "count": 6
+    },
+    {
+      "championId": 0,
+      "championName": "Skarner",
+      "role": "jungle",
+      "count": 6
+    },
+    {
+      "championId": 0,
+      "championName": "Aurora",
+      "role": "top",
+      "count": 6
+    },
+    {
+      "championId": 0,
+      "championName": "Seraphine",
+      "role": "support",
+      "count": 6
+    },
+    {
+      "championId": 0,
       "championName": "Swain",
       "role": "mid",
       "count": 6
     },
     {
       "championId": 0,
-      "championName": "Annie",
+      "championName": "Leblanc",
+      "role": "support",
+      "count": 6
+    },
+    {
+      "championId": 0,
+      "championName": "Yunara",
       "role": "support",
       "count": 5
     },
     {
       "championId": 0,
-      "championName": "Sylas",
+      "championName": "Annie",
       "role": "support",
       "count": 5
     },
@@ -616,13 +616,13 @@
     },
     {
       "championId": 0,
-      "championName": "AurelionSol",
-      "role": "top",
+      "championName": "Sylas",
+      "role": "support",
       "count": 5
     },
     {
       "championId": 0,
-      "championName": "Chogath",
+      "championName": "Sion",
       "role": "jungle",
       "count": 5
     },
@@ -634,62 +634,26 @@
     },
     {
       "championId": 0,
-      "championName": "Jinx",
-      "role": "adc",
-      "count": 5
-    },
-    {
-      "championId": 0,
-      "championName": "Anivia",
-      "role": "top",
-      "count": 5
-    },
-    {
-      "championId": 0,
-      "championName": "Ornn",
-      "role": "top",
-      "count": 5
-    },
-    {
-      "championId": 0,
-      "championName": "Viego",
+      "championName": "Nunu",
       "role": "jungle",
       "count": 5
     },
     {
       "championId": 0,
-      "championName": "Ziggs",
-      "role": "adc",
-      "count": 5
-    },
-    {
-      "championId": 0,
-      "championName": "Skarner",
-      "role": "jungle",
-      "count": 5
-    },
-    {
-      "championId": 0,
-      "championName": "Syndra",
-      "role": "adc",
-      "count": 5
-    },
-    {
-      "championId": 0,
-      "championName": "Seraphine",
+      "championName": "Braum",
       "role": "support",
       "count": 5
     },
     {
       "championId": 0,
-      "championName": "Vayne",
-      "role": "adc",
+      "championName": "Olaf",
+      "role": "top",
       "count": 5
     },
     {
       "championId": 0,
-      "championName": "Leblanc",
-      "role": "support",
+      "championName": "Neeko",
+      "role": "mid",
       "count": 5
     },
     {
@@ -700,13 +664,43 @@
     },
     {
       "championId": 0,
-      "championName": "Yasuo",
-      "role": "mid",
+      "championName": "Malphite",
+      "role": "top",
+      "count": 4
+    },
+    {
+      "championId": 0,
+      "championName": "Poppy",
+      "role": "support",
+      "count": 4
+    },
+    {
+      "championId": 0,
+      "championName": "Viktor",
+      "role": "adc",
       "count": 4
     },
     {
       "championId": 0,
       "championName": "Thresh",
+      "role": "support",
+      "count": 4
+    },
+    {
+      "championId": 0,
+      "championName": "Jayce",
+      "role": "jungle",
+      "count": 4
+    },
+    {
+      "championId": 0,
+      "championName": "AurelionSol",
+      "role": "top",
+      "count": 4
+    },
+    {
+      "championId": 0,
+      "championName": "Anivia",
       "role": "support",
       "count": 4
     },
@@ -718,68 +712,44 @@
     },
     {
       "championId": 0,
-      "championName": "Aphelios",
-      "role": "support",
-      "count": 4
-    },
-    {
-      "championId": 0,
-      "championName": "Gragas",
-      "role": "top",
-      "count": 4
-    },
-    {
-      "championId": 0,
-      "championName": "Nocturne",
+      "championName": "Chogath",
       "role": "jungle",
       "count": 4
     },
     {
       "championId": 0,
-      "championName": "Draven",
-      "role": "adc",
+      "championName": "Graves",
+      "role": "jungle",
       "count": 4
     },
     {
       "championId": 0,
-      "championName": "Cassiopeia",
-      "role": "top",
-      "count": 4
-    },
-    {
-      "championId": 0,
-      "championName": "Pantheon",
+      "championName": "Fiora",
       "role": "mid",
       "count": 4
     },
     {
       "championId": 0,
-      "championName": "Ashe",
+      "championName": "Syndra",
       "role": "adc",
       "count": 4
     },
     {
       "championId": 0,
-      "championName": "Jhin",
+      "championName": "Ziggs",
+      "role": "adc",
+      "count": 4
+    },
+    {
+      "championId": 0,
+      "championName": "Zeri",
       "role": "support",
       "count": 4
     },
     {
       "championId": 0,
-      "championName": "Lissandra",
-      "role": "mid",
-      "count": 4
-    },
-    {
-      "championId": 0,
-      "championName": "Kalista",
-      "role": "top",
-      "count": 4
-    },
-    {
-      "championId": 0,
-      "championName": "Aatrox",
-      "role": "top",
+      "championName": "Ezreal",
+      "role": "support",
       "count": 4
     },
     {
@@ -790,7 +760,13 @@
     },
     {
       "championId": 0,
-      "championName": "Shen",
+      "championName": "Trundle",
+      "role": "support",
+      "count": 4
+    },
+    {
+      "championId": 0,
+      "championName": "Gangplank",
       "role": "top",
       "count": 4
     },
@@ -802,13 +778,7 @@
     },
     {
       "championId": 0,
-      "championName": "Seraphine",
-      "role": "adc",
-      "count": 4
-    },
-    {
-      "championId": 0,
-      "championName": "Renata",
+      "championName": "Aphelios",
       "role": "support",
       "count": 3
     },
@@ -820,26 +790,8 @@
     },
     {
       "championId": 0,
-      "championName": "Smolder",
-      "role": "adc",
-      "count": 3
-    },
-    {
-      "championId": 0,
       "championName": "Karma",
       "role": "top",
-      "count": 3
-    },
-    {
-      "championId": 0,
-      "championName": "Anivia",
-      "role": "support",
-      "count": 3
-    },
-    {
-      "championId": 0,
-      "championName": "Xayah",
-      "role": "support",
       "count": 3
     },
     {
@@ -850,20 +802,38 @@
     },
     {
       "championId": 0,
-      "championName": "Taliyah",
+      "championName": "Anivia",
+      "role": "top",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Corki",
+      "role": "mid",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Kalista",
+      "role": "support",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Jinx",
       "role": "adc",
       "count": 3
     },
     {
       "championId": 0,
-      "championName": "Zeri",
-      "role": "support",
+      "championName": "Diana",
+      "role": "jungle",
       "count": 3
     },
     {
       "championId": 0,
-      "championName": "Ezreal",
-      "role": "support",
+      "championName": "Sivir",
+      "role": "adc",
       "count": 3
     },
     {
@@ -880,26 +850,26 @@
     },
     {
       "championId": 0,
-      "championName": "Caitlyn",
-      "role": "support",
-      "count": 3
-    },
-    {
-      "championId": 0,
-      "championName": "Sivir",
+      "championName": "Vayne",
       "role": "adc",
       "count": 3
     },
     {
       "championId": 0,
-      "championName": "Diana",
-      "role": "jungle",
+      "championName": "Vladimir",
+      "role": "mid",
       "count": 3
     },
     {
       "championId": 0,
-      "championName": "Tristana",
-      "role": "support",
+      "championName": "Pantheon",
+      "role": "mid",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Yorick",
+      "role": "top",
       "count": 3
     },
     {
@@ -910,7 +880,55 @@
     },
     {
       "championId": 0,
+      "championName": "DrMundo",
+      "role": "top",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Ekko",
+      "role": "adc",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Ekko",
+      "role": "support",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Ekko",
+      "role": "top",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Twitch",
+      "role": "support",
+      "count": 3
+    },
+    {
+      "championId": 0,
       "championName": "Kennen",
+      "role": "top",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Cassiopeia",
+      "role": "top",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Lillia",
+      "role": "jungle",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Zed",
       "role": "top",
       "count": 3
     },
@@ -922,20 +940,38 @@
     },
     {
       "championId": 0,
-      "championName": "Camille",
-      "role": "support",
-      "count": 3
-    },
-    {
-      "championId": 0,
-      "championName": "Vayne",
+      "championName": "Gragas",
       "role": "top",
       "count": 3
     },
     {
       "championId": 0,
-      "championName": "AurelionSol",
-      "role": "mid",
+      "championName": "Aatrox",
+      "role": "top",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Rumble",
+      "role": "top",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Draven",
+      "role": "adc",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Renata",
+      "role": "support",
+      "count": 3
+    },
+    {
+      "championId": 0,
+      "championName": "Trundle",
+      "role": "jungle",
       "count": 3
     },
     {
@@ -946,7 +982,7 @@
     },
     {
       "championId": 0,
-      "championName": "Galio",
+      "championName": "Shen",
       "role": "top",
       "count": 3
     },
@@ -964,18 +1000,6 @@
     },
     {
       "championId": 0,
-      "championName": "Poppy",
-      "role": "support",
-      "count": 2
-    },
-    {
-      "championId": 0,
-      "championName": "Draven",
-      "role": "support",
-      "count": 2
-    },
-    {
-      "championId": 0,
       "championName": "AurelionSol",
       "role": "support",
       "count": 2
@@ -988,14 +1012,14 @@
     },
     {
       "championId": 0,
-      "championName": "Kindred",
-      "role": "jungle",
+      "championName": "Smolder",
+      "role": "adc",
       "count": 2
     },
     {
       "championId": 0,
-      "championName": "Fiora",
-      "role": "mid",
+      "championName": "Veigar",
+      "role": "adc",
       "count": 2
     },
     {
@@ -1012,7 +1036,7 @@
     },
     {
       "championId": 0,
-      "championName": "Gwen",
+      "championName": "TwistedFate",
       "role": "top",
       "count": 2
     },
@@ -1024,26 +1048,50 @@
     },
     {
       "championId": 0,
-      "championName": "Tristana",
-      "role": "top",
+      "championName": "Corki",
+      "role": "support",
       "count": 2
     },
     {
       "championId": 0,
-      "championName": "Locke",
+      "championName": "Kennen",
       "role": "adc",
       "count": 2
     },
     {
       "championId": 0,
-      "championName": "Ekko",
+      "championName": "Ornn",
       "role": "top",
       "count": 2
     },
     {
       "championId": 0,
-      "championName": "Corki",
-      "role": "mid",
+      "championName": "Vladimir",
+      "role": "top",
+      "count": 2
+    },
+    {
+      "championId": 0,
+      "championName": "Ambessa",
+      "role": "jungle",
+      "count": 2
+    },
+    {
+      "championId": 0,
+      "championName": "Nocturne",
+      "role": "jungle",
+      "count": 2
+    },
+    {
+      "championId": 0,
+      "championName": "Jhin",
+      "role": "support",
+      "count": 2
+    },
+    {
+      "championId": 0,
+      "championName": "Ashe",
+      "role": "adc",
       "count": 2
     },
     {
@@ -1054,32 +1102,38 @@
     },
     {
       "championId": 0,
-      "championName": "Trundle",
+      "championName": "Ekko",
       "role": "jungle",
       "count": 2
     },
     {
       "championId": 0,
-      "championName": "DrMundo",
+      "championName": "Karthus",
+      "role": "top",
+      "count": 2
+    },
+    {
+      "championId": 0,
+      "championName": "Lissandra",
+      "role": "mid",
+      "count": 2
+    },
+    {
+      "championId": 0,
+      "championName": "Darius",
       "role": "top",
       "count": 2
     },
     {
       "championId": 0,
       "championName": "Kalista",
-      "role": "support",
-      "count": 2
-    },
-    {
-      "championId": 0,
-      "championName": "Mordekaiser",
       "role": "top",
       "count": 2
     },
     {
       "championId": 0,
-      "championName": "Rumble",
-      "role": "top",
+      "championName": "Hecarim",
+      "role": "jungle",
       "count": 2
     },
     {
@@ -1096,14 +1150,8 @@
     },
     {
       "championId": 0,
-      "championName": "Azir",
-      "role": "adc",
-      "count": 2
-    },
-    {
-      "championId": 0,
-      "championName": "Hwei",
-      "role": "mid",
+      "championName": "Caitlyn",
+      "role": "support",
       "count": 2
     },
     {
@@ -1120,26 +1168,62 @@
     },
     {
       "championId": 0,
-      "championName": "Hecarim",
+      "championName": "Bard",
       "role": "jungle",
       "count": 2
     },
     {
       "championId": 0,
-      "championName": "Xerath",
+      "championName": "Hwei",
       "role": "mid",
       "count": 2
     },
     {
       "championId": 0,
-      "championName": "KSante",
-      "role": "mid",
+      "championName": "Gwen",
+      "role": "top",
       "count": 2
     },
     {
       "championId": 0,
-      "championName": "Lillia",
+      "championName": "Quinn",
       "role": "jungle",
+      "count": 2
+    },
+    {
+      "championId": 0,
+      "championName": "AurelionSol",
+      "role": "mid",
+      "count": 2
+    },
+    {
+      "championId": 0,
+      "championName": "Twitch",
+      "role": "mid",
+      "count": 2
+    },
+    {
+      "championId": 0,
+      "championName": "Azir",
+      "role": "adc",
+      "count": 2
+    },
+    {
+      "championId": 0,
+      "championName": "Galio",
+      "role": "top",
+      "count": 2
+    },
+    {
+      "championId": 0,
+      "championName": "KogMaw",
+      "role": "adc",
+      "count": 2
+    },
+    {
+      "championId": 0,
+      "championName": "Pantheon",
+      "role": "top",
       "count": 2
     },
     {
@@ -1156,32 +1240,26 @@
     },
     {
       "championId": 0,
+      "championName": "Irelia",
+      "role": "mid",
+      "count": 1
+    },
+    {
+      "championId": 0,
       "championName": "Viktor",
       "role": "top",
       "count": 1
     },
     {
       "championId": 0,
-      "championName": "Zed",
-      "role": "jungle",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Xerath",
-      "role": "adc",
+      "championName": "Draven",
+      "role": "support",
       "count": 1
     },
     {
       "championId": 0,
       "championName": "Smolder",
       "role": "top",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Veigar",
-      "role": "adc",
       "count": 1
     },
     {
@@ -1198,14 +1276,14 @@
     },
     {
       "championId": 0,
-      "championName": "Fiora",
-      "role": "support",
+      "championName": "Anivia",
+      "role": "adc",
       "count": 1
     },
     {
       "championId": 0,
-      "championName": "TwistedFate",
-      "role": "top",
+      "championName": "Fiora",
+      "role": "support",
       "count": 1
     },
     {
@@ -1222,31 +1300,13 @@
     },
     {
       "championId": 0,
-      "championName": "Vladimir",
-      "role": "top",
+      "championName": "Zac",
+      "role": "jungle",
       "count": 1
     },
     {
       "championId": 0,
-      "championName": "Lucian",
-      "role": "top",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Vladimir",
-      "role": "support",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Vladimir",
-      "role": "adc",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Sett",
+      "championName": "Tristana",
       "role": "top",
       "count": 1
     },
@@ -1264,13 +1324,49 @@
     },
     {
       "championId": 0,
-      "championName": "Zac",
+      "championName": "Lucian",
+      "role": "top",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Sett",
+      "role": "mid",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Kassadin",
+      "role": "mid",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Malphite",
+      "role": "mid",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Vladimir",
+      "role": "adc",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Morgana",
       "role": "jungle",
       "count": 1
     },
     {
       "championId": 0,
-      "championName": "Darius",
+      "championName": "Kindred",
+      "role": "jungle",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Mordekaiser",
       "role": "top",
       "count": 1
     },
@@ -1282,56 +1378,38 @@
     },
     {
       "championId": 0,
-      "championName": "Karthus",
-      "role": "top",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Karthus",
-      "role": "support",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Ekko",
-      "role": "support",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Ekko",
-      "role": "adc",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Pyke",
-      "role": "jungle",
-      "count": 1
-    },
-    {
-      "championId": 0,
       "championName": "Lissandra",
       "role": "top",
       "count": 1
     },
     {
       "championId": 0,
-      "championName": "Neeko",
+      "championName": "DrMundo",
       "role": "mid",
       "count": 1
     },
     {
       "championId": 0,
-      "championName": "Bard",
-      "role": "jungle",
+      "championName": "Tristana",
+      "role": "support",
       "count": 1
     },
     {
       "championId": 0,
       "championName": "Illaoi",
       "role": "top",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Samira",
+      "role": "adc",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Xerath",
+      "role": "mid",
       "count": 1
     },
     {
@@ -1360,8 +1438,74 @@
     },
     {
       "championId": 0,
+      "championName": "Xayah",
+      "role": "support",
+      "count": 1
+    },
+    {
+      "championId": 0,
       "championName": "MissFortune",
       "role": "adc",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Camille",
+      "role": "support",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Milio",
+      "role": "support",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Swain",
+      "role": "adc",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Nami",
+      "role": "support",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Xerath",
+      "role": "adc",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Vayne",
+      "role": "support",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Vayne",
+      "role": "mid",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Leblanc",
+      "role": "top",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Tryndamere",
+      "role": "mid",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Talon",
+      "role": "support",
       "count": 1
     },
     {
@@ -1408,146 +1552,8 @@
     },
     {
       "championId": 0,
-      "championName": "Gragas",
-      "role": "support",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Zaahen",
-      "role": "jungle",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Yuumi",
-      "role": "support",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Yorick",
-      "role": "top",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Ambessa",
-      "role": "jungle",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Irelia",
-      "role": "adc",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Milio",
-      "role": "support",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Swain",
-      "role": "adc",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Ahri",
-      "role": "top",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Twitch",
-      "role": "mid",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Vayne",
-      "role": "mid",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Twitch",
-      "role": "support",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Vayne",
-      "role": "support",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Nami",
-      "role": "support",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Leblanc",
-      "role": "top",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Camille",
-      "role": "mid",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Galio",
-      "role": "adc",
-      "count": 1
-    },
-    {
-      "championId": 0,
       "championName": "Shaco",
       "role": "jungle",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Lucian",
-      "role": "support",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Sion",
-      "role": "mid",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Chogath",
-      "role": "top",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Trundle",
-      "role": "top",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Pantheon",
-      "role": "top",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Corki",
-      "role": "top",
       "count": 1
     },
     {
@@ -1558,7 +1564,31 @@
     },
     {
       "championId": 0,
-      "championName": "KogMaw",
+      "championName": "Lucian",
+      "role": "mid",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Akali",
+      "role": "adc",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Camille",
+      "role": "mid",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Locke",
+      "role": "jungle",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Aurora",
       "role": "adc",
       "count": 1
     },
@@ -1582,26 +1612,26 @@
     },
     {
       "championId": 0,
-      "championName": "Kennen",
-      "role": "adc",
+      "championName": "Chogath",
+      "role": "top",
       "count": 1
     },
     {
       "championId": 0,
-      "championName": "Quinn",
-      "role": "jungle",
+      "championName": "Taliyah",
+      "role": "support",
       "count": 1
     },
     {
       "championId": 0,
-      "championName": "Lucian",
+      "championName": "Yasuo",
+      "role": "support",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "KSante",
       "role": "mid",
-      "count": 1
-    },
-    {
-      "championId": 0,
-      "championName": "Akali",
-      "role": "adc",
       "count": 1
     },
     {
@@ -1619,6 +1649,24 @@
     {
       "championId": 0,
       "championName": "Katarina",
+      "role": "mid",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Yuumi",
+      "role": "support",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "LeeSin",
+      "role": "top",
+      "count": 1
+    },
+    {
+      "championId": 0,
+      "championName": "Trundle",
       "role": "mid",
       "count": 1
     }
